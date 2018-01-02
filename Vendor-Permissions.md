@@ -1,0 +1,30 @@
+| Section | Capability | Vendor | Stuff
+|-------------|--------------------------|---------------|------------|
+|  |  |  |  |
+| Dashboard | dokan_view_sales_overview | ✓ | ✓ |
+| Dashboard | dokan_view_sales_report_chart | ✓ | ✓ |
+| Dashboard | dokan_view_announcement | ✓ | ✓ |
+| Dashboard | dokan_view_order_report | ✓ | x |
+| Dashboard | dokan_view_review_reports | ✓ | x |
+| Dashboard | dokan_view_product_status_report | ✓ | ✓ |
+|  |  |  |  |
+| Product | dokan_add_product | ✓ | ✓ |
+| Product | dokan_edit_product | ✓ | ✓ |
+| Product | dokan_delete_product | ✓ | x |
+| Product | dokan_view_product | ✓ | ✓ |
+| Product | dokan_import_product | ✓ | ✓ |
+| Product | dokan_export_product | ✓ | ✓ |
+|  |  |  |  |
+| Coupon | dokan_add_coupon | ✓ | x |
+| Coupon | dokan_edit_coupon | ✓ | x |
+| Coupon | dokan_delete_coupon | ✓ | x |
+| Coupon | dokan_view_coupon | ✓ | ✓ |
+|  |  |  |  |
+| Reports | dokan_view_overview_report | ✓ | x |
+| Reports | dokan_view_daily_sale_report | ✓ | x |
+| Reports | dokan_view_top_selling_report | ✓ | x |
+| Reports | dokan_view_top_earning_report | ✓ | x |
+| Reports | dokan_view_statement_report | ✓ | x |
+|  |  |  |  |
+| Reviews | dokan_view_reviews | ✓ | ✓ |
+| Reviews | dokan_manage_reviews | ✓ | ✓ |
