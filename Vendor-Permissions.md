@@ -24,11 +24,11 @@
 | Coupon | dokan_delete_coupon | ✓ | x |
 | Coupon | dokan_view_coupon | ✓ | ✓ |
 |  |  |  |  |
-| Reports | dokan_view_overview_report | ✓ | x |
-| Reports | dokan_view_daily_sale_report | ✓ | x |
-| Reports | dokan_view_top_selling_report | ✓ | x |
-| Reports | dokan_view_top_earning_report | ✓ | x |
-| Reports | dokan_view_statement_report | ✓ | x |
+| Report | dokan_view_overview_report | ✓ | x |
+| Report | dokan_view_daily_sale_report | ✓ | x |
+| Report | dokan_view_top_selling_report | ✓ | x |
+| Report | dokan_view_top_earning_report | ✓ | x |
+| Report | dokan_view_statement_report | ✓ | x |
 |  |  |  |  |
-| Reviews | dokan_view_reviews | ✓ | ✓ |
-| Reviews | dokan_manage_reviews | ✓ | ✓ |
+| Review | dokan_view_reviews | ✓ | ✓ |
+| Review | dokan_manage_reviews | ✓ | ✓ |
