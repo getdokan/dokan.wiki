@@ -14,6 +14,11 @@
 | Product | dokan_import_product | ✓ | ✓ |
 | Product | dokan_export_product | ✓ | ✓ |
 |  |  |  |  |
+| Order | dokan_view_order | ✓ | ✓ |
+| Order | dokan_manage_order | ✓ | ✓ |
+| Order | dokan_manage_order_note | ✓ | ✓ |
+| Order | dokan_manage_refund | ✓ | x |
+|  |  |  |  |
 | Coupon | dokan_add_coupon | ✓ | x |
 | Coupon | dokan_edit_coupon | ✓ | x |
 | Coupon | dokan_delete_coupon | ✓ | x |
