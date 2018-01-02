@@ -4,7 +4,7 @@
 | Dashboard | dokan_view_sales_report_chart | ✓ | ✓ |
 | Dashboard | dokan_view_announcement | ✓ | ✓ |
 | Dashboard | dokan_view_order_report | ✓ | x |
-| Dashboard | dokan_view_review_reports | ✓ | x |
+| Dashboard | dokan_view_review_reports | ✓ | ✓ |
 | Dashboard | dokan_view_product_status_report | ✓ | ✓ |
 |  |  |  |  |
 | Product | dokan_add_product | ✓ | ✓ |
