@@ -1,6 +1,5 @@
 | Section | Capability | Vendor | Stuff
-|-------------|--------------------------|---------------|------------|
-|  |  |  |  |
+|----------------------|---------------------------------------|---------------|------------|
 | Dashboard | dokan_view_sales_overview | ✓ | ✓ |
 | Dashboard | dokan_view_sales_report_chart | ✓ | ✓ |
 | Dashboard | dokan_view_announcement | ✓ | ✓ |
