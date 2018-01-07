@@ -30,5 +30,4 @@
 | Report | dokan_view_top_earning_report | ✓ | x |
 | Report | dokan_view_statement_report | ✓ | x |
 |  |  |  |  |
-| Review | dokan_view_reviews | ✓ | ✓ |
 | Review | dokan_manage_reviews | ✓ | ✓ |
