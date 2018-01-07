@@ -31,3 +31,5 @@
 | Report | dokan_view_statement_report | ✓ | x |
 |  |  |  |  |
 | Review | dokan_manage_reviews | ✓ | ✓ |
+|  |  |  |  |
+| Withdraw | dokan_manage_withdraw | ✓ | x |
