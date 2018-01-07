@@ -23,7 +23,6 @@
 | Coupon | dokan_add_coupon | ✓ | x |
 | Coupon | dokan_edit_coupon | ✓ | x |
 | Coupon | dokan_delete_coupon | ✓ | x |
-| Coupon | dokan_view_coupon | ✓ | ✓ |
 |  |  |  |  |
 | Report | dokan_view_overview_report | ✓ | x |
 | Report | dokan_view_daily_sale_report | ✓ | x |
