@@ -33,3 +33,16 @@
 | Review | dokan_manage_reviews | ✓ | ✓ |
 |  |  |  |  |
 | Withdraw | dokan_manage_withdraw | ✓ | x |
+|  |  |  |  |
+| Menu | dokan_view_overview_menu | ✓ | ✓
+| Menu | dokan_view_product_menu | ✓ | ✓
+| Menu | dokan_view_order_menu | ✓ | ✓
+| Menu | dokan_view_coupon_menu | ✓ | x
+| Menu | dokan_view_report_menu | ✓ | x
+| Menu | dokan_view_review_menu | ✓ | ✓
+| Menu | dokan_view_withdraw_menu | ✓ | x
+| Menu | dokan_view_store_settings_menu | ✓ | ✓
+| Menu | dokan_view_store_payment_menu | ✓ | x
+| Menu | dokan_view_store_shipping_menu | ✓ | ✓
+| Menu | dokan_view_store_social_menu | ✓ | ✓
+| Menu | dokan_view_store_seo_menu | ✓ | ✓
