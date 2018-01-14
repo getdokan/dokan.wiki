@@ -9,7 +9,7 @@
 |  |  |  |  |
 | Product | dokan_add_product | ✓ | ✓ |
 | Product | dokan_edit_product | ✓ | ✓ |
-| Product | dokan_delete_product | ✓ | x |
+| Product | dokan_delete_product | ✓ | ✓ |
 | Product | dokan_view_product | ✓ | ✓ |
 | Product | dokan_duplicate_product | ✓ | ✓ |
 | Product | dokan_import_product | ✓ | ✓ |
